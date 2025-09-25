@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dotnet-mvc-first-app", "dotnet-mvc-first-app\dotnet-mvc-first-app.csproj", "{3C48816E-1C23-4E49-AECC-E134A0DE54AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3C48816E-1C23-4E49-AECC-E134A0DE54AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C48816E-1C23-4E49-AECC-E134A0DE54AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C48816E-1C23-4E49-AECC-E134A0DE54AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C48816E-1C23-4E49-AECC-E134A0DE54AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {340D6AFE-AC52-4020-AFA5-0D2C9A87655A}
+	EndGlobalSection
+EndGlobal
